@@ -9,13 +9,13 @@ Built by **Digital Horizon**.
 ## Install (Windows 10/11, 64-bit)
 
 1. Go to the [**Releases**](https://github.com/xdigitalhorizonx/xGokBot/releases/latest) page.
-2. Download **`zGokBot Setup 0.1.0.exe`**.
+2. Download **`zGokBot-Setup-0.1.0.exe`**.
 3. Double-click it. Windows SmartScreen will warn because the installer isn't code-signed yet — click **More info → Run anyway**. (This is expected for a fresh in-house app.)
 4. Follow the installer, then launch **zGokBot**.
 
 **Verify the download (optional).** In PowerShell:
 ```powershell
-Get-FileHash "$HOME\Downloads\zGokBot Setup 0.1.0.exe" -Algorithm SHA256
+Get-FileHash "$HOME\Downloads\zGokBot-Setup-0.1.0.exe" -Algorithm SHA256
 ```
 It should equal:
 ```
