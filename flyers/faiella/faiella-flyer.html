@@ -49,8 +49,8 @@ body{font-family:'Public Sans',sans-serif;color:var(--ink);-webkit-font-smoothin
 .strip i{display:block;width:5px;height:5px;border-radius:50%;background:var(--brand-d);opacity:.55}
 
 /* ---------- services ---------- */
-.body{flex:1;padding:.24in .5in 0;display:grid;grid-template-columns:1fr 1fr;column-gap:.42in;align-content:start}
-.col{display:flex;flex-direction:column;gap:15px}
+.body{flex:1;padding:.3in .5in 0;display:grid;grid-template-columns:1fr 1fr;column-gap:.42in;align-content:start}
+.col{display:flex;flex-direction:column;gap:21px}
 .sec h2{font-family:'Newsreader',serif;font-size:19.5px;font-weight:600;color:var(--brand);line-height:1;display:flex;align-items:baseline;gap:9px;padding-bottom:6px;border-bottom:1.5px solid var(--line);position:relative}
 .sec h2::after{content:"";position:absolute;left:0;bottom:-1.5px;width:38px;height:1.5px;background:var(--accent)}
 .sec h2 .n{font-family:'Public Sans',sans-serif;font-size:9px;font-weight:700;letter-spacing:.14em;color:var(--accent)}
@@ -60,24 +60,16 @@ body{font-family:'Public Sans',sans-serif;color:var(--ink);-webkit-font-smoothin
 .sec li.star{font-weight:700;color:var(--brand)}
 .sec li.star::before{content:"★";background:none;width:auto;height:auto;top:-.02em;left:0;font-size:11px;color:var(--accent)}
 
-/* estate planning feature */
-.estate{grid-column:1 / -1;margin-top:18px;background:var(--brand);color:#fff;border-radius:14px;padding:13px 18px 14px;position:relative;overflow:hidden}
-.estate .new{position:absolute;top:12px;right:16px;font-size:8.5px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--brand-d);background:var(--accent);padding:4px 9px;border-radius:999px}
-.estate h2{font-family:'Newsreader',serif;font-size:19.5px;font-weight:600;line-height:1}
-.estate h2 em{font-style:italic;font-weight:500;color:var(--accent)}
-.estate p{font-size:10.5px;color:rgba(255,255,255,.72);margin-top:4px}
-.estate ul{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:5px 16px;margin-top:9px}
-.estate li{font-size:11.5px;line-height:1.25;padding-left:14px;position:relative}
-.estate li::before{content:"";position:absolute;left:1px;top:.45em;width:5px;height:5px;border-radius:50%;background:var(--accent)}
+.sec h2 .cert{margin-left:auto;align-self:center;font-family:'Public Sans',sans-serif;font-size:8px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--brand-d);background:var(--accent);padding:4px 8px;border-radius:999px}
 
-/* broker box */
-.broker{background:var(--tint);border:1.5px solid var(--accent);border-radius:14px;padding:12px 15px;display:grid;grid-template-columns:auto 1fr;column-gap:13px;align-items:center}
-.broker .big{font-family:'Newsreader',serif;font-weight:600;color:var(--brand);font-size:13.5px;line-height:1.18}
-.broker .lead{text-align:center;border-right:1px solid var(--line);padding-right:13px}
-.broker .num{display:block;font-family:'Newsreader',serif;font-weight:600;font-size:38px;line-height:.9;color:var(--accent);letter-spacing:-.02em}
-.broker .num small{display:block;font-size:9px;font-family:'Public Sans',sans-serif;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--brand);margin-top:4px}
-.broker p{font-size:10.5px;line-height:1.38;color:var(--ink);margin-top:5px}
-.broker .shop{font-family:'Caveat',cursive;font-size:22px;font-weight:700;color:var(--accent-d);line-height:1;margin-top:7px}
+/* broker band */
+.broker{grid-column:1 / -1;margin-top:26px;background:var(--brand);color:#fff;border-radius:14px;padding:14px 20px;display:grid;grid-template-columns:auto 1fr auto;column-gap:18px;align-items:center}
+.broker .lead{text-align:center;border-right:1px solid rgba(255,255,255,.18);padding-right:18px}
+.broker .num{display:block;font-family:'Newsreader',serif;font-weight:600;font-size:40px;line-height:.9;color:var(--accent);letter-spacing:-.02em}
+.broker small{display:block;font-size:9px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.8);margin-top:5px}
+.broker .big{font-family:'Newsreader',serif;font-weight:600;font-size:15px;line-height:1.2}
+.broker p{font-size:10.5px;line-height:1.38;color:rgba(255,255,255,.72);margin-top:4px}
+.broker .shop{font-family:'Caveat',cursive;font-size:24px;font-weight:700;color:var(--accent);line-height:.95;text-align:center;padding-left:18px;border-left:1px solid rgba(255,255,255,.18)}
 
 /* ---------- footer ---------- */
 .foot{flex:none;background:var(--brand-d);color:#fff;margin-top:auto;padding:.17in .5in .16in;display:grid;grid-template-columns:auto 1fr auto;gap:18px;align-items:center}
@@ -130,7 +122,47 @@ body{font-family:'Public Sans',sans-serif;color:var(--ink);-webkit-font-smoothin
   <main class="body">
     <div class="col">
       <section class="sec">
-        <h2>Health</h2>
+        <h2><span class="n">01</span>Estate Planning<span class="cert">Certified Estate Advisor</span></h2>
+        <ul>
+          <li>Life insurance for wealth transfer</li>
+          <li>Beneficiary designation reviews</li>
+          <li>Estate liquidity &amp; final expense</li>
+          <li>Annuity probate-avoidance strategies</li>
+          <li>Hybrid life + long-term care</li>
+          <li>Whole-plan coordination</li>
+        </ul>
+      </section>
+      <section class="sec">
+        <h2><span class="n">02</span>Financial Solutions</h2>
+        <ul>
+          <li class="star">Fixed and Indexed Annuities</li>
+          <li class="star">Single Premium Immediate Annuities</li>
+        </ul>
+      </section>
+      <section class="sec">
+        <h2><span class="n">03</span>Life</h2>
+        <ul>
+          <li class="star">Final Expense</li>
+          <li>Whole Ordinary Life</li>
+          <li>Universal Life</li>
+          <li>Term Life</li>
+          <li>Single Premium</li>
+          <li>Living Benefits</li>
+        </ul>
+      </section>
+    </div>
+
+    <div class="col">
+      <section class="sec">
+        <h2><span class="n">04</span>Income Replacement</h2>
+        <ul>
+          <li>Hospital Indemnity</li>
+          <li>Long / Short Term Disability</li>
+          <li>Short Term Care</li>
+        </ul>
+      </section>
+      <section class="sec">
+        <h2><span class="n">05</span>Health</h2>
         <ul>
           <li class="star">Medicare Supplement</li>
           <li>Medicare Advantage</li>
@@ -142,64 +174,23 @@ body{font-family:'Public Sans',sans-serif;color:var(--ink);-webkit-font-smoothin
         </ul>
       </section>
       <section class="sec">
-        <h2>Income Replacement</h2>
-        <ul>
-          <li>Hospital Indemnity</li>
-          <li>Long / Short Term Disability</li>
-          <li>Short Term Care</li>
-        </ul>
-      </section>
-      <section class="sec">
-        <h2>Financial Solutions</h2>
-        <ul>
-          <li class="star">Fixed and Indexed Annuities</li>
-          <li class="star">Single Premium Immediate Annuities</li>
-        </ul>
-      </section>
-    </div>
-
-    <div class="col">
-      <section class="sec">
-        <h2>Life</h2>
-        <ul>
-          <li class="star">Final Expense</li>
-          <li>Whole Ordinary Life</li>
-          <li>Universal Life</li>
-          <li>Term Life</li>
-          <li>Single Premium</li>
-          <li>Living Benefits</li>
-        </ul>
-      </section>
-      <section class="sec">
-        <h2>Long Term Care</h2>
+        <h2><span class="n">06</span>Long Term Care</h2>
         <ul>
           <li>Nursing Home</li>
           <li>Assisted Living</li>
           <li>Home Health Care</li>
         </ul>
       </section>
-      <div class="broker">
-        <div class="lead"><span class="num">300+<small>companies</small></span><div class="shop">We shop,<br>you save.</div></div>
-        <div>
-          <div class="big">Independent licensed brokers with access to 300+ companies, including A+ rated carriers in your area.</div>
-          <p>We also work with business owners &amp; groups for health, life &amp; retirement plans.</p>
-        </div>
-      </div>
     </div>
 
-    <section class="estate">
-      <span class="new">Certified Estate Advisor</span>
-      <h2>Estate <em>Planning</em></h2>
-      <p>Your legacy structured, protected, and aligned with your long-term goals.</p>
-      <ul>
-        <li>Life insurance for wealth transfer</li>
-        <li>Beneficiary designation reviews</li>
-        <li>Estate liquidity &amp; final expense</li>
-        <li>Annuity probate-avoidance strategies</li>
-        <li>Hybrid life + long-term care</li>
-        <li>Whole-plan coordination</li>
-      </ul>
-    </section>
+    <div class="broker">
+      <div class="lead"><span class="num">300+</span><small>companies</small></div>
+      <div>
+        <div class="big">Independent licensed brokers with access to 300+ companies, including A+ rated carriers in your area.</div>
+        <p>We also work with business owners &amp; groups for health, life &amp; retirement plans.</p>
+      </div>
+      <div class="shop">We shop,<br>you save.</div>
+    </div>
   </main>
 
   <footer class="foot">
