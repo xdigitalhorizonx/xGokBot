@@ -25,7 +25,7 @@ body{font-family:'Public Sans',sans-serif;color:var(--ink);-webkit-font-smoothin
 .badge{flex:none;width:62px;height:62px;border-radius:50%;background:var(--accent);color:var(--brand-d);display:flex;align-items:center;justify-content:center;font-family:'Newsreader',serif;font-weight:700;font-size:27px;letter-spacing:-.01em}
 .lockup .nm{display:flex;flex-direction:column;line-height:1.05}
 .lockup .name{font-family:'Newsreader',serif;font-size:27px;font-weight:600}
-.lockup .sub{font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:rgba(255,255,255,.7);margin-top:5px}
+.lockup .sub{font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:rgba(255,255,255,.92);margin-top:5px}
 
 .eyebrow{display:inline-block;margin-top:20px;font-size:9.5px;letter-spacing:.17em;text-transform:uppercase;font-weight:700;color:var(--brand-d);background:var(--accent);padding:6px 13px;border-radius:999px}
 .title{font-family:'Newsreader',serif;font-weight:600;font-size:33px;line-height:1.03;letter-spacing:-.02em;margin-top:12px}
@@ -42,7 +42,7 @@ body{font-family:'Public Sans',sans-serif;color:var(--ink);-webkit-font-smoothin
 .portrait img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 18%}
 .portrait .tag{position:absolute;left:-.32in;bottom:-.16in;background:#fff;color:var(--brand);padding:7px 12px 8px;border-radius:10px;box-shadow:0 10px 24px rgba(0,0,0,.3);transform:rotate(-2deg);z-index:2}
 .portrait .sig{font-family:'Caveat',cursive;font-size:22px;font-weight:700;line-height:1}
-.portrait .st{font-size:8px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:var(--muted);margin-top:2px}
+.portrait .st{font-size:8px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:var(--brand);margin-top:2px}
 
 /* ---------- menu strip ---------- */
 .strip{flex:none;background:var(--accent);color:var(--brand-d);display:flex;align-items:center;justify-content:center;gap:14px;height:.36in;font-size:11.5px;font-weight:700;letter-spacing:.32em;text-transform:uppercase}
@@ -66,9 +66,9 @@ body{font-family:'Public Sans',sans-serif;color:var(--ink);-webkit-font-smoothin
 .broker{grid-column:1 / -1;margin-top:26px;background:var(--brand);color:#fff;border-radius:14px;padding:14px 20px;display:grid;grid-template-columns:auto 1fr auto;column-gap:18px;align-items:center}
 .broker .lead{text-align:center;border-right:1px solid rgba(255,255,255,.18);padding-right:18px}
 .broker .num{display:block;font-family:'Newsreader',serif;font-weight:600;font-size:40px;line-height:.9;color:var(--accent);letter-spacing:-.02em}
-.broker small{display:block;font-size:9px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.8);margin-top:5px}
+.broker small{display:block;font-size:9px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#fff;margin-top:5px}
 .broker .big{font-family:'Newsreader',serif;font-weight:600;font-size:15px;line-height:1.2}
-.broker p{font-size:10.5px;line-height:1.38;color:rgba(255,255,255,.72);margin-top:4px}
+.broker p{font-size:10.5px;line-height:1.38;color:rgba(255,255,255,.92);font-weight:500;margin-top:4px}
 .broker .shop{font-family:'Caveat',cursive;font-size:24px;font-weight:700;color:var(--accent);line-height:.95;text-align:center;padding-left:18px;border-left:1px solid rgba(255,255,255,.18)}
 
 /* ---------- footer ---------- */
@@ -77,13 +77,17 @@ body{font-family:'Public Sans',sans-serif;color:var(--ink);-webkit-font-smoothin
 .foot .qr img{width:100%;height:100%;display:block}
 .foot .ask{font-family:'Newsreader',serif;font-size:21px;font-weight:600;line-height:1.05}
 .foot .ask em{font-style:italic;font-weight:500;color:var(--accent)}
-.foot .free{font-size:10.5px;color:rgba(255,255,255,.72);margin-top:4px;line-height:1.4}
+.foot .free{font-size:10.5px;color:rgba(255,255,255,.92);font-weight:500;margin-top:4px;line-height:1.4}
+.foot .msg{margin-left:46px}
+.foot .scan{position:relative;display:inline-block;margin-top:5px;font-family:'Caveat',cursive;font-size:21px;font-weight:700;line-height:1;color:var(--accent)}
+.foot .scan svg{position:absolute;right:100%;top:-21px;margin-right:6px;width:58px;height:40px;overflow:visible}
+.foot .scan path{fill:none;stroke:var(--accent);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
 .foot .phone{text-align:right}
 .foot .phone .cl{font-size:8.5px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--accent)}
 .foot .phone .cv{font-family:'Newsreader',serif;font-size:25px;font-weight:600;line-height:1.05}
-.foot .phone .web{font-size:11px;font-weight:600;color:rgba(255,255,255,.85);margin-top:2px}
-.legal{flex:none;background:var(--brand-d);color:rgba(255,255,255,.5);font-size:7.5px;line-height:1.4;padding:0 .5in .14in;text-align:center}
-.legal .rule{height:1px;background:rgba(255,255,255,.12);margin-bottom:6px}
+.foot .phone .web{font-size:11px;font-weight:600;color:#fff;margin-top:2px}
+.legal{flex:none;background:var(--brand-d);color:rgba(255,255,255,.88);font-size:8px;font-weight:500;line-height:1.4;padding:0 .5in .14in;text-align:center}
+.legal .rule{height:1px;background:rgba(255,255,255,.25);margin-bottom:6px}
 </style>
 </head>
 <body>
@@ -196,9 +200,10 @@ body{font-family:'Public Sans',sans-serif;color:var(--ink);-webkit-font-smoothin
 
   <footer class="foot">
     <div class="qr"><img src="assets/qr-faiellainsurance.svg" alt="QR code to faiellainsurance.com"></div>
-    <div>
+    <div class="msg">
       <div class="ask">Questions? <em>Please ask!</em></div>
-      <div class="free">Free, no-pressure reviews — one-on-one, always with Daniel.<br>Scan to visit faiellainsurance.com</div>
+      <div class="free">Free, no-pressure reviews — one-on-one, always with Daniel.</div>
+      <div class="scan"><svg viewBox="0 0 58 40" aria-hidden="true"><path d="M55 32 C 40 38, 18 34, 5 13"/><path d="M5 13 L 14 15.5 M5 13 L 4.5 22"/></svg>Scan to visit faiellainsurance.com</div>
     </div>
     <div class="phone">
       <div class="cl">Call or text</div>
