@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Daniel J. Faiella Insurance Advisors — Menu of Services</title>
+<style>
+@font-face{font-family:'Newsreader';font-weight:400 700;src:url(assets/newsreader-latin.woff2) format('woff2')}
+@font-face{font-family:'Public Sans';font-weight:400 700;src:url(assets/public-sans-latin.woff2) format('woff2')}
+@font-face{font-family:'Caveat';font-weight:400 700;src:url(assets/caveat-latin.woff2) format('woff2')}
+:root{--brand:#1b2c55;--brand-d:#14213d;--accent:#b48a3c;--accent-d:#8c6b27;--tint:#f5f2ea;--paper:#fbfaf6;--ink:#1a2236;--muted:#5b6478;--line:#e8e2d4}
+@page{size:8.5in 11in;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#d9d6cf}
+body{font-family:'Public Sans',sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:8.5in;height:11in;margin:0 auto;background:var(--paper);position:relative;overflow:hidden;display:flex;flex-direction:column}
+@media print{html,body{background:none}.page{margin:0}}
+
+/* ---------- header ---------- */
+.hero{position:relative;background:var(--brand-d);color:#fff;height:3.05in;padding:.42in .5in 0;overflow:hidden;flex:none}
+.hero .glow{position:absolute;inset:0;background:radial-gradient(5in 3.6in at 80% 30%,rgba(180,138,60,.28),transparent 62%)}
+.hero .wm{position:absolute;top:-.55in;left:-.25in;font-family:'Newsreader',serif;font-size:3.6in;font-weight:700;line-height:1;color:rgba(255,255,255,.04);letter-spacing:-.02em}
+.hero-in{position:relative;display:grid;grid-template-columns:1fr 2.15in;gap:.35in;height:100%}
+
+.lockup{display:flex;align-items:center;gap:14px}
+.badge{flex:none;width:62px;height:62px;border-radius:50%;background:var(--accent);color:var(--brand-d);display:flex;align-items:center;justify-content:center;font-family:'Newsreader',serif;font-weight:700;font-size:27px;letter-spacing:-.01em}
+.lockup .nm{display:flex;flex-direction:column;line-height:1.05}
+.lockup .name{font-family:'Newsreader',serif;font-size:27px;font-weight:600}
+.lockup .sub{font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:rgba(255,255,255,.92);margin-top:5px}
+
+.eyebrow{display:inline-block;margin-top:20px;font-size:9.5px;letter-spacing:.17em;text-transform:uppercase;font-weight:700;color:var(--brand-d);background:var(--accent);padding:6px 13px;border-radius:999px}
+.title{font-family:'Newsreader',serif;font-weight:600;font-size:33px;line-height:1.03;letter-spacing:-.02em;margin-top:12px}
+.title em{font-style:italic;font-weight:500;color:var(--accent)}
+
+.contact{display:flex;gap:22px;margin-top:17px;font-size:11.5px}
+.contact div{display:flex;flex-direction:column;gap:2px}
+.contact .cl{font-size:8.5px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--accent)}
+.contact .cv{font-weight:600;color:#fff}
+
+.portrait{position:relative;align-self:start;margin-top:2px}
+.portrait .frame{position:absolute;inset:-10px;border:2px solid var(--accent);border-radius:16px;transform:rotate(-3deg)}
+.portrait .card{position:relative;border-radius:14px;overflow:hidden;height:2.38in;box-shadow:0 16px 36px rgba(0,0,0,.45)}
+.portrait img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 18%}
+.portrait .tag{position:absolute;left:-.32in;bottom:-.16in;background:#fff;color:var(--brand);padding:7px 12px 8px;border-radius:10px;box-shadow:0 10px 24px rgba(0,0,0,.3);transform:rotate(-2deg);z-index:2}
+.portrait .sig{font-family:'Caveat',cursive;font-size:22px;font-weight:700;line-height:1}
+.portrait .st{font-size:8px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:var(--brand);margin-top:2px}
+
+/* ---------- menu strip ---------- */
+.strip{flex:none;background:var(--accent);color:var(--brand-d);display:flex;align-items:center;justify-content:center;gap:14px;height:.36in;font-size:11.5px;font-weight:700;letter-spacing:.32em;text-transform:uppercase}
+.strip i{display:block;width:5px;height:5px;border-radius:50%;background:var(--brand-d);opacity:.55}
+
+/* ---------- services ---------- */
+.body{flex:1;padding:.3in .5in 0;display:grid;grid-template-columns:1fr 1fr;column-gap:.42in;align-content:start}
+.col{display:flex;flex-direction:column;gap:21px}
+.sec h2{font-family:'Newsreader',serif;font-size:19.5px;font-weight:600;color:var(--brand);line-height:1;display:flex;align-items:baseline;gap:9px;padding-bottom:6px;border-bottom:1.5px solid var(--line);position:relative}
+.sec h2::after{content:"";position:absolute;left:0;bottom:-1.5px;width:38px;height:1.5px;background:var(--accent)}
+.sec h2 .n{font-family:'Public Sans',sans-serif;font-size:9px;font-weight:700;letter-spacing:.14em;color:var(--accent)}
+.sec ul{list-style:none;margin-top:8px;display:grid;gap:4.5px}
+.sec li{font-size:12.5px;line-height:1.25;padding-left:16px;position:relative;color:var(--ink)}
+.sec li::before{content:"";position:absolute;left:2px;top:.48em;width:5px;height:5px;border-radius:50%;background:var(--accent)}
+.sec li.star{font-weight:700;color:var(--brand)}
+.sec li.star::before{content:"★";background:none;width:auto;height:auto;top:-.02em;left:0;font-size:11px;color:var(--accent)}
+
+.sec h2 .cert{margin-left:auto;align-self:center;font-family:'Public Sans',sans-serif;font-size:8px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--brand-d);background:var(--accent);padding:4px 8px;border-radius:999px}
+
+/* broker band */
+.broker{grid-column:1 / -1;margin-top:26px;background:var(--brand);color:#fff;border-radius:14px;padding:14px 20px;display:grid;grid-template-columns:auto 1fr auto;column-gap:18px;align-items:center}
+.broker .lead{text-align:center;border-right:1px solid rgba(255,255,255,.18);padding-right:18px}
+.broker .num{display:block;font-family:'Newsreader',serif;font-weight:600;font-size:40px;line-height:.9;color:var(--accent);letter-spacing:-.02em}
+.broker small{display:block;font-size:9px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#fff;margin-top:5px}
+.broker .big{font-family:'Newsreader',serif;font-weight:600;font-size:15px;line-height:1.2}
+.broker p{font-size:10.5px;line-height:1.38;color:rgba(255,255,255,.92);font-weight:500;margin-top:4px}
+.broker .shop{font-family:'Caveat',cursive;font-size:24px;font-weight:700;color:var(--accent);line-height:.95;text-align:center;padding-left:18px;border-left:1px solid rgba(255,255,255,.18)}
+
+/* ---------- footer ---------- */
+.foot{flex:none;background:var(--brand-d);color:#fff;margin-top:auto;padding:.17in .5in .16in;display:grid;grid-template-columns:auto 1fr auto;gap:18px;align-items:center}
+.foot .qr{width:.82in;height:.82in;background:#fff;border-radius:8px;padding:6px}
+.foot .qr img{width:100%;height:100%;display:block}
+.foot .ask{font-family:'Newsreader',serif;font-size:21px;font-weight:600;line-height:1.05}
+.foot .ask em{font-style:italic;font-weight:500;color:var(--accent)}
+.foot .free{font-size:10.5px;color:rgba(255,255,255,.92);font-weight:500;margin-top:4px;line-height:1.4}
+.foot .msg{margin-left:46px}
+.foot .scan{position:relative;display:inline-block;margin-top:5px;font-family:'Caveat',cursive;font-size:21px;font-weight:700;line-height:1;color:var(--accent)}
+.foot .scan svg{position:absolute;right:100%;top:-21px;margin-right:6px;width:58px;height:40px;overflow:visible}
+.foot .scan path{fill:none;stroke:var(--accent);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.foot .phone{text-align:right}
+.foot .phone .cl{font-size:8.5px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--accent)}
+.foot .phone .cv{font-family:'Newsreader',serif;font-size:25px;font-weight:600;line-height:1.05}
+.foot .phone .web{font-size:11px;font-weight:600;color:#fff;margin-top:2px}
+.legal{flex:none;background:var(--brand-d);color:rgba(255,255,255,.88);font-size:8px;font-weight:500;line-height:1.4;padding:0 .5in .14in;text-align:center}
+.legal .rule{height:1px;background:rgba(255,255,255,.25);margin-bottom:6px}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="hero">
+    <div class="glow"></div>
+    <div class="wm">DF</div>
+    <div class="hero-in">
+      <div>
+        <div class="lockup">
+          <div class="badge">DF</div>
+          <div class="nm"><span class="name">Daniel J. Faiella</span><span class="sub">Insurance Advisors</span></div>
+        </div>
+        <span class="eyebrow">Carson City · Northern Nevada</span>
+        <h1 class="title">Everyone can benefit from the power of <em>guarantees</em></h1>
+        <div class="contact">
+          <div><span class="cl">Call or text</span><span class="cv">775-315-5572</span></div>
+          <div><span class="cl">Email</span><span class="cv">daniel@faiellainsurance.com</span></div>
+          <div><span class="cl">Web</span><span class="cv">faiellainsurance.com</span></div>
+        </div>
+      </div>
+      <div class="portrait">
+        <div class="frame"></div>
+        <div class="card"><img src="assets/daniel-faiella-portrait.jpg" alt="Daniel J. Faiella"></div>
+        <div class="tag">
+          <div class="sig">Daniel J. Faiella</div>
+          <div class="st">Independent Broker · Estate Advisor</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="strip"><i></i>Menu of Services<i></i></div>
+
+  <main class="body">
+    <div class="col">
+      <section class="sec">
+        <h2><span class="n">01</span>Estate Planning<span class="cert">Certified Estate Advisor</span></h2>
+        <ul>
+          <li>Nevada trust law</li>
+          <li>Pour-over will</li>
+          <li>IRA beneficiary trust</li>
+          <li>Healthcare power of attorney</li>
+          <li>Financial power of attorney</li>
+          <li>Intangible assets protection</li>
+          <li>24/7 legal support</li>
+        </ul>
+      </section>
+      <section class="sec">
+        <h2><span class="n">02</span>Financial Solutions</h2>
+        <ul>
+          <li class="star">Fixed and Indexed Annuities</li>
+          <li class="star">Single Premium Immediate Annuities</li>
+        </ul>
+      </section>
+      <section class="sec">
+        <h2><span class="n">03</span>Life</h2>
+        <ul>
+          <li class="star">Final Expense</li>
+          <li>Whole Ordinary Life</li>
+          <li>Universal Life</li>
+          <li>Term Life</li>
+          <li>Single Premium</li>
+          <li>Living Benefits</li>
+        </ul>
+      </section>
+    </div>
+
+    <div class="col">
+      <section class="sec">
+        <h2><span class="n">04</span>Income Replacement</h2>
+        <ul>
+          <li>Hospital Indemnity</li>
+          <li>Long / Short Term Disability</li>
+          <li>Short Term Care</li>
+        </ul>
+      </section>
+      <section class="sec">
+        <h2><span class="n">05</span>Health</h2>
+        <ul>
+          <li class="star">Medicare Supplement</li>
+          <li>Medicare Advantage</li>
+          <li>Prescription Drug Plan</li>
+          <li>Cancer</li>
+          <li>Heart Attack</li>
+          <li>Stroke</li>
+          <li>Dental / Vision / Hearing</li>
+        </ul>
+      </section>
+      <section class="sec">
+        <h2><span class="n">06</span>Long Term Care</h2>
+        <ul>
+          <li>Nursing Home</li>
+          <li>Assisted Living</li>
+          <li>Home Health Care</li>
+        </ul>
+      </section>
+    </div>
+
+    <div class="broker">
+      <div class="lead"><span class="num">300+</span><small>companies</small></div>
+      <div>
+        <div class="big">Independent licensed brokers with access to 300+ companies, including A+ rated carriers in your area.</div>
+        <p>We also work with business owners &amp; groups for health, life &amp; retirement plans.</p>
+      </div>
+      <div class="shop">We shop,<br>you save.</div>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <div class="qr"><img src="assets/qr-faiellainsurance.svg" alt="QR code to faiellainsurance.com"></div>
+    <div class="msg">
+      <div class="ask">Questions? <em>Please ask!</em></div>
+      <div class="free">Free, no-pressure reviews — one-on-one, always with Daniel.</div>
+      <div class="scan"><svg viewBox="0 0 58 40" aria-hidden="true"><path d="M55 32 C 40 38, 18 34, 5 13"/><path d="M5 13 L 14 15.5 M5 13 L 4.5 22"/></svg>Scan to visit faiellainsurance.com</div>
+    </div>
+    <div class="phone">
+      <div class="cl">Call or text</div>
+      <div class="cv">775-315-5572</div>
+      <div class="web">daniel@faiellainsurance.com</div>
+    </div>
+  </footer>
+  <div class="legal">
+    <div class="rule"></div>
+    NV Insurance Producer License #4184409 (Life &amp; Health) · NPN 22092300 · Not connected with or endorsed by the U.S. government or the federal Medicare program.
+  </div>
+
+</div>
+</body>
+</html>
