@@ -7,18 +7,24 @@
 @font-face{font-family:'Newsreader';font-weight:400 700;src:url(assets/newsreader-latin.woff2) format('woff2')}
 @font-face{font-family:'Public Sans';font-weight:400 700;src:url(assets/public-sans-latin.woff2) format('woff2')}
 @font-face{font-family:'Caveat';font-weight:400 700;src:url(assets/caveat-latin.woff2) format('woff2')}
-:root{--brand:#1b2c55;--brand-d:#14213d;--accent:#b48a3c;--accent-d:#8c6b27;--tint:#f5f2ea;--paper:#fbfaf6;--ink:#1a2236;--muted:#5b6478;--line:#e8e2d4}
+:root{--b:0in;--brand:#1b2c55;--brand-d:#14213d;--accent:#b48a3c;--accent-d:#8c6b27;--tint:#f5f2ea;--paper:#fbfaf6;--ink:#1a2236;--muted:#5b6478;--line:#e8e2d4}
 @page{size:8.5in 11in;margin:0}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{background:#d9d6cf}
 body{font-family:'Public Sans',sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-.page{width:8.5in;height:11in;margin:0 auto;background:var(--paper);position:relative;overflow:hidden;display:flex;flex-direction:column}
+.page{width:calc(8.5in + 2*var(--b));height:calc(11in + 2*var(--b));margin:0 auto;background:var(--paper);position:relative;overflow:hidden;display:flex;flex-direction:column}
 @media print{html,body{background:none}.page{margin:0}}
+/* print-kit modes: ?bleed = 0.125in bleed on all sides; ?marks = bleed + crop marks on a 9.5x12in sheet */
+html.bleed{--b:.125in}
+html.marks body{background:#fff;width:9.5in;height:12in;position:relative}
+html.marks .page{position:absolute;left:.375in;top:.375in;margin:0}
+.cm{position:absolute;background:#000}
+.slug{position:absolute;left:1in;bottom:.12in;font:7px/1 'Public Sans',sans-serif;color:#000}
 
 /* ---------- header ---------- */
-.hero{position:relative;background:var(--brand-d);color:#fff;height:3.05in;padding:.42in .5in 0;overflow:hidden;flex:none}
+.hero{position:relative;background:var(--brand-d);color:#fff;height:calc(3.05in + var(--b));padding:calc(.42in + var(--b)) calc(.5in + var(--b)) 0;overflow:hidden;flex:none}
 .hero .glow{position:absolute;inset:0;background:radial-gradient(5in 3.6in at 80% 30%,rgba(180,138,60,.28),transparent 62%)}
-.hero .wm{position:absolute;top:-.55in;left:-.25in;font-family:'Newsreader',serif;font-size:3.6in;font-weight:700;line-height:1;color:rgba(255,255,255,.04);letter-spacing:-.02em}
+.hero .wm{position:absolute;top:calc(-.55in + var(--b));left:calc(-.25in + var(--b));font-family:'Newsreader',serif;font-size:3.6in;font-weight:700;line-height:1;color:rgba(255,255,255,.04);letter-spacing:-.02em}
 .hero-in{position:relative;display:grid;grid-template-columns:1fr 2.15in;gap:.35in;height:100%}
 
 .lockup{display:flex;align-items:center;gap:14px}
@@ -49,7 +55,7 @@ body{font-family:'Public Sans',sans-serif;color:var(--ink);-webkit-font-smoothin
 .strip i{display:block;width:5px;height:5px;border-radius:50%;background:var(--brand-d);opacity:.55}
 
 /* ---------- services ---------- */
-.body{flex:1;padding:.3in .5in 0;display:grid;grid-template-columns:1fr 1fr;column-gap:.42in;align-content:start}
+.body{flex:1;padding:.3in calc(.5in + var(--b)) 0;display:grid;grid-template-columns:1fr 1fr;column-gap:.42in;align-content:start}
 .col{display:flex;flex-direction:column;gap:21px}
 .sec h2{font-family:'Newsreader',serif;font-size:19.5px;font-weight:600;color:var(--brand);line-height:1;display:flex;align-items:baseline;gap:9px;padding-bottom:6px;border-bottom:1.5px solid var(--line);position:relative}
 .sec h2::after{content:"";position:absolute;left:0;bottom:-1.5px;width:38px;height:1.5px;background:var(--accent)}
@@ -72,7 +78,7 @@ body{font-family:'Public Sans',sans-serif;color:var(--ink);-webkit-font-smoothin
 .broker .shop{font-family:'Caveat',cursive;font-size:24px;font-weight:700;color:var(--accent);line-height:.95;text-align:center;padding-left:18px;border-left:1px solid rgba(255,255,255,.18)}
 
 /* ---------- footer ---------- */
-.foot{flex:none;background:var(--brand-d);color:#fff;margin-top:auto;padding:.17in .5in .16in;display:grid;grid-template-columns:auto 1fr auto;gap:18px;align-items:center}
+.foot{flex:none;background:var(--brand-d);color:#fff;margin-top:auto;padding:.17in calc(.5in + var(--b)) .16in;display:grid;grid-template-columns:auto 1fr auto;gap:18px;align-items:center}
 .foot .qr{width:.82in;height:.82in;background:#fff;border-radius:8px;padding:6px}
 .foot .qr img{width:100%;height:100%;display:block}
 .foot .ask{font-family:'Newsreader',serif;font-size:21px;font-weight:600;line-height:1.05}
@@ -86,11 +92,23 @@ body{font-family:'Public Sans',sans-serif;color:var(--ink);-webkit-font-smoothin
 .foot .phone .cl{font-size:8.5px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--accent)}
 .foot .phone .cv{font-family:'Newsreader',serif;font-size:25px;font-weight:600;line-height:1.05}
 .foot .phone .web{font-size:11px;font-weight:600;color:#fff;margin-top:2px}
-.legal{flex:none;background:var(--brand-d);color:rgba(255,255,255,.88);font-size:8px;font-weight:500;line-height:1.4;padding:0 .5in .14in;text-align:center}
+.legal{flex:none;background:var(--brand-d);color:rgba(255,255,255,.88);font-size:8px;font-weight:500;line-height:1.4;padding:0 calc(.5in + var(--b)) calc(.22in + var(--b));text-align:center}
 .legal .rule{height:1px;background:rgba(255,255,255,.25);margin-bottom:6px}
 </style>
 </head>
 <body>
+<script>
+(function(){var q=location.search,h=document.documentElement;
+if(/bleed|marks/.test(q))h.classList.add('bleed');
+if(/marks/.test(q)){h.classList.add('marks');
+document.addEventListener('DOMContentLoaded',function(){
+ var b=document.body,T=.5,W=9.5,H=12,L=.25,G=.0625+.125,t=.25/72; /* marks .25in long, start 1/16in outside the bleed, .25pt hairlines */
+ function m(x,y,w,h){var d=document.createElement('div');d.className='cm';d.style.cssText='left:'+x+'in;top:'+y+'in;width:'+w+'in;height:'+h+'in';b.appendChild(d)}
+ [T,W-T].forEach(function(x){m(x-t/2,T-G-L,t,L);m(x-t/2,H-T+G,t,L)});
+ [T,H-T].forEach(function(y){m(T-G-L,y-t/2,L,t);m(W-T+G,y-t/2,L,t)});
+ var s=document.createElement('div');s.className='slug';s.textContent='Daniel J. Faiella Insurance Advisors flyer \u00b7 Trim 8.5 \u00d7 11 in \u00b7 Bleed 0.125 in \u00b7 Crop marks at trim';b.appendChild(s);
+});}})();
+</script>
 <div class="page">
 
   <header class="hero">
